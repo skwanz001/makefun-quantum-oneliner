@@ -1,0 +1,5 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: Quantum One-Liner Sprint (u-adzinsyariif-quantum-one-liner-sprint-fbe18676) — https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676
+
+Entry: a program (main.py, Python 3.13 stdlib only) that writes exactly one funny line, at most 280 characters, spoken by a quantum computer, to /output/entry.txt. Judged pairwise on wit first, then originality, then voice, then clean landing. Built with the brainstorming skill for the angle and the make_fun_submission_preflight skill for the checks.
